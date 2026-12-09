@@ -9,7 +9,7 @@ require (
 	go.rgst.io/jaredallard/slogext/v2 v2.3.0
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
-	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 	sigs.k8s.io/controller-runtime v0.25.3
 )
 
