@@ -25,6 +25,7 @@ import (
 	"slices"
 	"strconv"
 	"strings"
+	"time"
 
 	"github.com/jaredallard/ingress-anubis/internal/config"
 	"go.rgst.io/jaredallard/slogext/v2"
@@ -158,7 +159,7 @@ func (ir *IngressReconciler) Reconcile(ctx context.Context, req reconcile.Reques
 			return reconcile.Result{}, fmt.Errorf("failed to add finalizer: %w", err)
 		}
 
-		return reconcile.Result{Requeue: true}, nil
+		return reconcile.Result{RequeueAfter: time.Second}, nil
 	}
 
 	// Grab the first valid backend from the ingress, we'll use that as
